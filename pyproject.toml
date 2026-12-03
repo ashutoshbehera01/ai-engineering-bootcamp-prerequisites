@@ -1,0 +1,32 @@
+[project]
+name = "ai-engineering-bootcamp-prerequisites"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ashutoshbehera", email = "YOUR_ID+ashutoshbehera01@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=3.6.1",
+    "groq>=1.7.0",
+    "ipykernel>=7.4.0",
+    "openai>=3.60.0",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.3",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.67.0",
+]
+
+[project.scripts]
+ai-engineering-bootcamp-prerequisites = "ai_engineering_bootcamp_prerequisites:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.workspace]
+members = [
+    "apps/api",
+    "apps/chatbot_ui",
+]
